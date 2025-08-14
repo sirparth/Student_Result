@@ -1,0 +1,67 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7fa;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #004080;
+}
+
+.student-info p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.course-list {
+    margin-top: 30px;
+}
+
+.course-list h2 {
+    color: #004080;
+    margin-bottom: 15px;
+}
+
+.course-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.course-list li {
+    background-color: #eaf2ff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 5px solid #004080;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.course-list li:hover {
+    background-color: #d6e7ff;
+}
+
+.course-title {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.course-code {
+    font-size: 14px;
+    color: #555;
+}

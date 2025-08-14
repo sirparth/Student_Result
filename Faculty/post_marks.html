@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Marks</title>
+    <link rel="stylesheet" href="marks.css">
+</head>
+<body>
+    <div class="marks-card">
+        <h2>Post Student Marks</h2>
+        <form>
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" name="studentName" placeholder="Enter student name" required>
+
+            <label for="rollNo">Roll Number</label>
+            <input type="text" id="rollNo" name="rollNo" placeholder="Enter roll number" required>
+
+            <label for="course">Course</label>
+            <select id="course" name="course" required>
+                <option value="">-- Select Course --</option>
+                <option value="DBMS">DBMS - CS301</option>
+                <option value="OS">Operating Systems - CS302</option>
+                <option value="OOP">OOP in Java - CS303</option>
+            </select>
+
+            <label for="marks">Marks</label>
+            <input type="number" id="marks" name="marks" placeholder="Enter marks" required min="0" max="100">
+
+            <button type="submit">Submit Marks</button>
+        </form>
+    </div>
+</body>
+</html>
