@@ -1,65 +1,69 @@
-
+/* Page background & centering */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f7fa;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
     margin: 0;
-    padding: 0;
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
 }
 
+/* Form container */
 .container {
-    background: white;
-    padding: 25px 35px;
-    border-radius: 12px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
     width: 350px;
 }
 
+/* Heading */
 h2 {
     text-align: center;
     color: #333;
     margin-bottom: 20px;
 }
 
+/* Labels */
 label {
-    font-weight: bold;
     display: block;
-    margin-top: 15px;
     margin-bottom: 5px;
+    font-weight: bold;
     color: #555;
 }
 
+/* Input & Select fields */
 input, select {
     width: 100%;
     padding: 10px;
-    border-radius: 6px;
+    margin-bottom: 15px;
+    border-radius: 5px;
     border: 1px solid #ccc;
-    margin-bottom: 10px;
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-input:focus, select:focus {
     outline: none;
-    border-color: #4CAF50;
-    box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+    font-size: 14px;
+    transition: border 0.3s;
 }
 
+/* Focus effect */
+input:focus, select:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 5px rgba(37,117,252,0.5);
+}
+
+/* Button */
 button {
     width: 100%;
-    padding: 12px;
-    background-color: #4CAF50;
-    border: none;
-    border-radius: 6px;
-    font-size: 16px;
+    padding: 10px;
+    background: #2575fc;
     color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
     cursor: pointer;
-    transition: 0.3s;
+    transition: background 0.3s;
 }
 
 button:hover {
-    background-color: #45a049;
+    background: #1a5ed8;
 }
